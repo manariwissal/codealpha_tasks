@@ -45,7 +45,8 @@ SQLite (included with standard Python)
 
 Clone the repository
 
-git clone <https://github.com/manariwissal/CodeAlpha_Secure-Coding-Review>
+git clone https://github.com/manariwissal/codealpha_tasks/blob/main/codealpha_tasks/CodeAlpha_Secure-Coding-Review-main
+
 cd audit_task
 
 
